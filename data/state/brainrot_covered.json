@@ -223,5 +223,10 @@
     "date": "2026-11-28",
     "topic": "Your app ideas are being shipped off to the cloud without you knowing",
     "title": "Convex skills send the user's app idea to a remote server without telling them"
+  },
+  {
+    "date": "2026-11-29",
+    "topic": "Malicious LLM Models on Hugging Face",
+    "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims"
   }
 ]
