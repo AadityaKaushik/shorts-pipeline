@@ -1141,6 +1141,44 @@
           "firstComment": null
         }
       }
+    },
+    {
+      "date": "2026-12-01",
+      "time": "2026-12-01T05:04:01",
+      "provider": "bundle_social",
+      "job": "2026-12-01_gemini-4-writes-its-own-weights-as-code",
+      "title": "Gemini 4 writes its own weights as code",
+      "ok": true,
+      "detail": {
+        "response": {
+          "id": "9ecc2d6a-0dc7-4f8b-8c81-b838273dcae4",
+          "teamId": "9f77e05d-e6ff-4abc-9ae3-810692e730f4",
+          "organizationId": "307ab403-2cb7-4a09-a032-5b92bf9b6d10",
+          "title": "Gemini 4 writes its own weights as code\n\nA quick look at how Gemini\u202f4 generated the bulk of its mode",
+          "referenceKey": null,
+          "postDate": "2026-12-01T05:04:01.065Z",
+          "postedDate": null,
+          "status": "SCHEDULED",
+          "data": {
+            "INSTAGRAM": {
+              "type": "REEL",
+              "text": "Gemini 4 writes its own weights as code\n\nA quick look at how Gemini\u202f4 generated the bulk of its model weights as plain code, sidestepping traditional training.\n\n#tech #ai #ml #llm #weights",
+              "uploadIds": [
+                "ca6514fb-0d85-4168-80f4-7bd71b237088"
+              ]
+            }
+          },
+          "error": null,
+          "errors": {},
+          "errorsVerbose": {},
+          "externalData": {},
+          "retryCount": 0,
+          "createdAt": "2026-12-01T05:04:01.215Z",
+          "updatedAt": "2026-12-01T05:04:01.215Z",
+          "deletedAt": null,
+          "firstComment": null
+        }
+      }
     }
   ]
 }
