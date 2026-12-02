@@ -238,5 +238,10 @@
     "date": "2026-12-01",
     "topic": "AI writes its own LLM weights as code",
     "title": "I built an LLM where Gemini 4 wrote the initial weights as code"
+  },
+  {
+    "date": "2026-12-02",
+    "topic": "LLM Prompt Caches: Claude Naps, GPT Stalls",
+    "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
   }
 ]

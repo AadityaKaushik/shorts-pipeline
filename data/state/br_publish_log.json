@@ -1179,6 +1179,44 @@
           "firstComment": null
         }
       }
+    },
+    {
+      "date": "2026-12-02",
+      "time": "2026-12-02T05:10:08",
+      "provider": "bundle_social",
+      "job": "2026-12-02_claude-s-cache-nap-costs-devs-more-than-",
+      "title": "Claude\u2019s cache nap costs devs more than GPT\u2019s coffee break",
+      "ok": true,
+      "detail": {
+        "response": {
+          "id": "3a251590-ae32-4f0c-afa2-4cd36e3437f2",
+          "teamId": "9f77e05d-e6ff-4abc-9ae3-810692e730f4",
+          "organizationId": "307ab403-2cb7-4a09-a032-5b92bf9b6d10",
+          "title": "Claude\u2019s cache nap costs devs more than GPT\u2019s coffee break\n\nClaude\u2019s short\u2011pause cache policy burns ",
+          "referenceKey": null,
+          "postDate": "2026-12-02T05:10:07.961Z",
+          "postedDate": null,
+          "status": "SCHEDULED",
+          "data": {
+            "INSTAGRAM": {
+              "type": "REEL",
+              "text": "Claude\u2019s cache nap costs devs more than GPT\u2019s coffee break\n\nClaude\u2019s short\u2011pause cache policy burns a lot more money than GPT\u2019s, even though both charge the same per\u2011token rates.\n\n#tech #ai #coding #anthropic #openai",
+              "uploadIds": [
+                "1fa82258-1ff7-4ffe-8ee2-96c3358afa1d"
+              ]
+            }
+          },
+          "error": null,
+          "errors": {},
+          "errorsVerbose": {},
+          "externalData": {},
+          "retryCount": 0,
+          "createdAt": "2026-12-02T05:10:08.211Z",
+          "updatedAt": "2026-12-02T05:10:08.211Z",
+          "deletedAt": null,
+          "firstComment": null
+        }
+      }
     }
   ]
 }
