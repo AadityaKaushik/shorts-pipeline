@@ -239,6 +239,11 @@
       "topic": "IP Packet Fragmentation & Reassembly",
       "category": "computer networks",
       "date": "2026-11-27"
+    },
+    {
+      "topic": "Two's Complement Negative Numbers",
+      "category": "digital logic and computer organization",
+      "date": "2026-12-03"
     }
   ]
 }
