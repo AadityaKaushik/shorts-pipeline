@@ -249,6 +249,11 @@
       "topic": "Aliasing in Digital Video",
       "category": "signals and systems",
       "date": "2026-12-04"
+    },
+    {
+      "topic": "Latent Space Interpolation in Variational Autoencoders",
+      "category": "generative AI",
+      "date": "2026-12-04"
     }
   ]
 }
