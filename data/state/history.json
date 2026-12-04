@@ -244,6 +244,11 @@
       "topic": "Two's Complement Negative Numbers",
       "category": "digital logic and computer organization",
       "date": "2026-12-03"
+    },
+    {
+      "topic": "Aliasing in Digital Video",
+      "category": "signals and systems",
+      "date": "2026-12-04"
     }
   ]
 }
