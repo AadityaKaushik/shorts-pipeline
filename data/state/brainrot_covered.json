@@ -248,5 +248,10 @@
     "date": "2026-12-04",
     "topic": "748B LLM on a single RTX 4090",
     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090"
+  },
+  {
+    "date": "2026-12-05",
+    "topic": "AI Rediscovered an NSA\u2011Known Crypto Attack",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
   }
 ]
