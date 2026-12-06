@@ -253,5 +253,10 @@
     "date": "2026-12-05",
     "topic": "AI Rediscovered an NSA\u2011Known Crypto Attack",
     "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
+  },
+  {
+    "date": "2026-12-06",
+    "topic": "Post\u2011Quantum Panic: Chrome Dumps Your HTTPS Certs",
+    "title": "Chrome will stop trusting popular HTTPS certificates in March"
   }
 ]
