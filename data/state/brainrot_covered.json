@@ -258,5 +258,10 @@
     "date": "2026-12-06",
     "topic": "Post\u2011Quantum Panic: Chrome Dumps Your HTTPS Certs",
     "title": "Chrome will stop trusting popular HTTPS certificates in March"
+  },
+  {
+    "date": "2026-12-07",
+    "topic": "Claude\u2019s token\u2011burning bug reporter",
+    "title": "Claude now burns your own tokens preparing bug reports for Anthropic"
   }
 ]
