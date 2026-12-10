@@ -268,5 +268,10 @@
     "date": "2026-12-09",
     "topic": "When AI agents start speaking in secret code",
     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers"
+  },
+  {
+    "date": "2026-12-10",
+    "topic": "Terraform State Breach: When Your IaC Gets Hacked",
+    "title": "HashiCorp has identified unauthorized access to HCP Terraform"
   }
 ]

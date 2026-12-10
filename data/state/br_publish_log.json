@@ -1407,6 +1407,44 @@
           "firstComment": null
         }
       }
+    },
+    {
+      "date": "2026-12-10",
+      "time": "2026-12-10T05:07:42",
+      "provider": "bundle_social",
+      "job": "2026-12-10_hashicorp-suspends-terraform-saas-after-",
+      "title": "HashiCorp suspends Terraform SaaS after unauthorized access",
+      "ok": true,
+      "detail": {
+        "response": {
+          "id": "c2da81eb-bee4-4a84-b992-8562df86380d",
+          "teamId": "9f77e05d-e6ff-4abc-9ae3-810692e730f4",
+          "organizationId": "307ab403-2cb7-4a09-a032-5b92bf9b6d10",
+          "title": "HashiCorp suspends Terraform SaaS after unauthorized access\n\nHashiCorp revealed that its HCP Terrafo",
+          "referenceKey": null,
+          "postDate": "2026-12-10T05:07:42.244Z",
+          "postedDate": null,
+          "status": "SCHEDULED",
+          "data": {
+            "INSTAGRAM": {
+              "type": "REEL",
+              "text": "HashiCorp suspends Terraform SaaS after unauthorized access\n\nHashiCorp revealed that its HCP Terraform SaaS suffered unauthorized access, prompting a service suspension. The breach spares on\u2011prem tools and no product releases appear compromised.\n\n#tech #terraform #cloud #security #devops",
+              "uploadIds": [
+                "500c9214-837f-4306-83f0-46a2866b4085"
+              ]
+            }
+          },
+          "error": null,
+          "errors": {},
+          "errorsVerbose": {},
+          "externalData": {},
+          "retryCount": 0,
+          "createdAt": "2026-12-10T05:07:42.398Z",
+          "updatedAt": "2026-12-10T05:07:42.398Z",
+          "deletedAt": null,
+          "firstComment": null
+        }
+      }
     }
   ]
 }
