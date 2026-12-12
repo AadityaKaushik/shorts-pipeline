@@ -273,5 +273,10 @@
     "date": "2026-12-10",
     "topic": "Terraform State Breach: When Your IaC Gets Hacked",
     "title": "HashiCorp has identified unauthorized access to HCP Terraform"
+  },
+  {
+    "date": "2026-12-12",
+    "topic": "Discord drops Electron for Rust",
+    "title": "Discord is ditching Electron for a new Rust-based client"
   }
 ]
