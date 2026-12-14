@@ -278,5 +278,10 @@
     "date": "2026-12-12",
     "topic": "Discord drops Electron for Rust",
     "title": "Discord is ditching Electron for a new Rust-based client"
+  },
+  {
+    "date": "2026-12-14",
+    "topic": "From Echo Dot to Open\u2011World: Mapping a Town with Voice Commands",
+    "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot"
   }
 ]

@@ -1483,6 +1483,44 @@
           "firstComment": null
         }
       }
+    },
+    {
+      "date": "2026-12-14",
+      "time": "2026-12-14T05:06:00",
+      "provider": "bundle_social",
+      "job": "2026-12-14_turning-a-polish-spa-town-into-a-144-km-",
+      "title": "Turning a Polish spa town into a 144\u202fkm\u00b2 game with an Echo Dot",
+      "ok": true,
+      "detail": {
+        "response": {
+          "id": "3691d864-e4c4-46b2-94e4-347b89dbdc37",
+          "teamId": "9f77e05d-e6ff-4abc-9ae3-810692e730f4",
+          "organizationId": "307ab403-2cb7-4a09-a032-5b92bf9b6d10",
+          "title": "Turning a Polish spa town into a 144\u202fkm\u00b2 game with an Echo Dot\n\nA developer used an old Echo Dot wir",
+          "referenceKey": null,
+          "postDate": "2026-12-14T05:05:59.867Z",
+          "postedDate": null,
+          "status": "SCHEDULED",
+          "data": {
+            "INSTAGRAM": {
+              "type": "REEL",
+              "text": "Turning a Polish spa town into a 144\u202fkm\u00b2 game with an Echo Dot\n\nA developer used an old Echo Dot wired to Codex to turn his Polish hometown into a 144\u202fkm\u00b2 browser game, all driven by voice commands.\n\n#tech #ai #gaming #python #opensource",
+              "uploadIds": [
+                "78eb1091-29d2-48ae-8558-97f9e0ae9d6d"
+              ]
+            }
+          },
+          "error": null,
+          "errors": {},
+          "errorsVerbose": {},
+          "externalData": {},
+          "retryCount": 0,
+          "createdAt": "2026-12-14T05:06:00.005Z",
+          "updatedAt": "2026-12-14T05:06:00.005Z",
+          "deletedAt": null,
+          "firstComment": null
+        }
+      }
     }
   ]
 }
