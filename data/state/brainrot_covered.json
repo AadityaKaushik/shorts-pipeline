@@ -283,5 +283,10 @@
     "date": "2026-12-14",
     "topic": "From Echo Dot to Open\u2011World: Mapping a Town with Voice Commands",
     "title": "I turned my hometown into a 144 km\u00b2 open world by talking to an old Echo Dot"
+  },
+  {
+    "date": "2026-12-15",
+    "topic": "Terraform Outage: When IaC Goes Dark",
+    "title": "HashiCorp HCP Terraform is still down after the weekend"
   }
 ]
